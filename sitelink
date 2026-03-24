@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gustavo Roger</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --primary: #6366f1;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at top, #1e293b, #020617);
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+    }
+
+    .card {
+      width: 90%;
+      max-width: 380px;
+      padding: 35px 25px;
+      border-radius: 18px;
+      background: rgba(17,24,39,0.8);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+      text-align: center;
+      animation: fade 0.7s ease;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      margin: 0 auto 15px;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 28px;
+      color: white;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 5px;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 5px 10px;
+      font-size: 12px;
+      border-radius: 999px;
+      background: rgba(99,102,241,0.15);
+      color: #a5b4fc;
+    }
+
+    .links {
+      margin-top: 25px;
+    }
+
+    .links a {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      padding: 14px;
+      margin: 10px 0;
+      border-radius: 12px;
+      background: #1f2937;
+      transition: all 0.25s ease;
+      font-size: 14px;
+    }
+
+    .links a:hover {
+      background: var(--primary);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(99,102,241,0.4);
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 11px;
+      color: #6b7280;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="card">
+
+    <div class="avatar">GR</div>
+
+    <h1>Gustavo Roger</h1>
+    <p class="subtitle">Análise e Desenvolvimento de Sistemas</p>
+
+    <div class="badge">Especialista em HTML & CSS</div>
+
+    <div class="links">
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+    </div>
+
+    <footer>© 2026</footer>
+
+  </div>
+
+</body>
+</html>
